@@ -1,5 +1,7 @@
 ## Unreleased
 
+## 2.2.0
+
 -   Updated to MediaWiki 1.47:
     -   Added `blockIndefiniteExpiry`, `blockIndefiniteExpiryLabel`, `wgCreateAccountUsernamePolicyBulletsHtml`, `wgCreateAccountUsernamePolicyUrl`, `wgEnableChunkedUploads`, `wgMaxPhpUploadSize`, `wgMinUploadChunkSize`, `wgReauthCurrentlyRequired`, `wgReauthOperation`, and `wgStructuredChangeFiltersRestrictedTags` configuration values (see `mw.config`).
     -   Added `mw.tempUserCreated.showCondensedPopup()` function.
